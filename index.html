@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#2E7D32">
+    <title>KÉFIRÚ | Una idea viva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <nav class="topbar" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <img class="brand-mark" src="assets/img/logo.jpeg" alt="Logo de KÉFIRÚ: gomitas de colores, hojas y burbujas">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#idea">Nuestra idea</a>
+        <a href="#mercado">Mercado</a>
+        <a href="#competencia">Alternativas</a>
+        <a href="#prototipo">Cómo se hace</a>
+        <a class="nav-cta" href="#declaracion-final">Uso de IA</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero section" id="inicio">
+        <div class="hero-copy">
+          <img class="hero-logo" src="assets/img/logo.jpeg" alt="Logo oficial KÉFIRÚ: una idea viva">
+          <p class="eyebrow"><span></span> Una idea que nace en la UdeA</p>
+          <h1>Pequeñas gomitas,<br><em>una idea viva</em></h1>
+          <p class="hero-lead">Una forma nueva y divertida de disfrutar el kéfir de agua: gomitas pequeñas, suaves y hechas con pulpa de frutas reales. Sus cultivos vivos son microorganismos que transforman el kéfir; seguimos estudiando cómo conservarlos en cada gomita. Sin promesas médicas: información clara y sabores que pueden seguir creciendo.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#idea">Conoce nuestra idea <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#prototipo">Mira cómo se hace</a>
+          </div>
+          <a class="text-link" href="#declaracion-final">Cómo usamos herramientas de IA →</a>
+        </div>
+
+        <div class="hero-visual">
+          <div class="carousel" id="hero-carousel" role="region" aria-label="Fotos y video del prototipo" aria-roledescription="carrusel">
+            <div class="carousel-stage" aria-live="polite">
+              <div class="carousel-slide is-active" data-slide="0" aria-label="1 de 4: Video del producto">
+                <video src="assets/img/videoProducto.mp4" poster="assets/img/Foto3.jpeg" autoplay muted loop playsinline controls preload="metadata" aria-label="Video del prototipo de gomitas KÉFIRÚ">
+                  Tu navegador no puede reproducir este video.
+                </video>
+                <img class="print-poster" src="assets/img/Foto3.jpeg" alt="Prototipo de gomitas KÉFIRÚ en un recipiente">
+                <span class="media-caption">Así se ve nuestra idea en el laboratorio</span>
+              </div>
+              <div class="carousel-slide" data-slide="1" aria-label="2 de 4: Gomitas de frutas en el recipiente" hidden>
+                <img src="assets/img/Foto3.jpeg" alt="Gomitas de fruta del prototipo KÉFIRÚ, vistas desde arriba" fetchpriority="high">
+                <span class="media-caption">Pequeñas gomitas, hechas para compartir</span>
+              </div>
+              <div class="carousel-slide" data-slide="2" aria-label="3 de 4: Gomitas en la tapa del recipiente" hidden>
+                <img src="assets/img/Foto1.jpeg" alt="Gomitas de formas frutales en una tapa roja">
+                <span class="media-caption">Formas divertidas y fruta de verdad</span>
+              </div>
+              <div class="carousel-slide" data-slide="3" aria-label="4 de 4: Prototipo de gomitas" hidden>
+                <img src="assets/img/Foto2.jpeg" alt="Prototipo KÉFIRÚ con gomitas de distintos sabores">
+                <span class="media-caption">Cada lote nos ayuda a aprender y mejorar</span>
+              </div>
+              <button class="carousel-arrow prev" type="button" aria-label="Ver elemento anterior">‹</button>
+              <button class="carousel-arrow next" type="button" aria-label="Ver elemento siguiente">›</button>
+            </div>
+            <div class="carousel-controls">
+              <div class="carousel-dots" role="group" aria-label="Elegir elemento del carrusel">
+                <button class="carousel-dot is-active" type="button" aria-label="Mostrar video" aria-current="true"></button>
+                <button class="carousel-dot" type="button" aria-label="Mostrar Foto 3"></button>
+                <button class="carousel-dot" type="button" aria-label="Mostrar Foto 1"></button>
+                <button class="carousel-dot" type="button" aria-label="Mostrar Foto 2"></button>
+              </div>
+              <button class="carousel-toggle" type="button" aria-pressed="false">Pausar carrusel</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section opn" id="idea">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Una idea con propósito</p>
+          <h2>Del kéfir a una gomita amable</h2>
+        </div>
+        <div class="opn-grid">
+          <article class="opn-card problem">
+            <span class="opn-number">01</span>
+            <div class="opn-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M24 7c7 11 13 17 13 24a13 13 0 0 1-26 0C11 24 17 18 24 7Z"/><path d="M18 31c1 3 3 4 6 5"/></svg>
+            </div>
+            <h3>El reto</h3>
+            <p>El kéfir de agua se toma como bebida y puede tener un sabor ácido. A algunas familias les cuesta encontrar una forma práctica y agradable de probarlo.</p>
+          </article>
+          <article class="opn-card opportunity">
+            <span class="opn-number">02</span>
+            <div class="opn-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M9 34c8-1 12-6 14-14 2 7 7 11 16 11"/><path d="M12 14c7 0 11 3 12 9-7 0-11-3-12-9ZM27 12c6-1 10 1 12 6-6 2-10 0-12-6Z"/></svg>
+            </div>
+            <h3>Una oportunidad</h3>
+            <p>Las gomitas son fáciles de llevar y conocidas por muchas familias. Queremos explorar una nueva forma de disfrutar un alimento fermentado, paso a paso y con datos claros.</p>
+          </article>
+          <article class="opn-card solution">
+            <span class="opn-number">03</span>
+            <div class="opn-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M14 13c6-5 14-5 20 0l-2 22c-5 4-11 4-16 0l-2-22Z"/><path d="M19 18c1-3 3-4 5-4s4 1 5 4M19 25h.1M25 29h.1M30 24h.1"/></svg>
+            </div>
+            <h3>La idea KÉFIRÚ</h3>
+            <p>Estamos creando una gomita suave con kéfir de agua y pulpa de frutas reales. Los cultivos vivos son microorganismos diminutos que participan en la fermentación; su presencia y estabilidad se deben comprobar en cada etapa.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section market" id="mercado">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Una primera mirada al mercado</p>
+          <h2>¿A quién queremos llegar?</h2>
+        </div>
+        <div class="market-grid">
+          <div class="market-copy">
+            <h3>Familias curiosas</h3>
+            <p>Madres, padres y cuidadores que buscan opciones ricas, prácticas y con ingredientes e información fáciles de entender.</p>
+            <div class="metric-note">
+              <span>i</span>
+              <p><strong>Cifras de referencia</strong><br>Son estimaciones para explorar el mercado; no representan ventas ni resultados garantizados.</p>
+            </div>
+          </div>
+          <div class="tam-map" aria-label="Estimaciones de mercado TAM, SAM y SOM">
+            <article class="market-metric tam">
+              <span class="market-label">TAM <small>Mercado total estimado</small></span>
+              <strong>COP 380 mil millones</strong>
+              <p>Referencia del mercado colombiano de gomitas que se venden como suplementos.</p>
+              <i aria-hidden="true"></i>
+            </article>
+            <article class="market-metric sam">
+              <span class="market-label">SAM <small>Mercado al que podríamos llegar</small></span>
+              <strong>COP 49 mil millones</strong>
+              <p>Estimación asociada al 13% de la población concentrada en Antioquia.</p>
+              <i aria-hidden="true"></i>
+            </article>
+            <article class="market-metric som">
+              <span class="market-label">SOM <small>Meta inicial por explorar</small></span>
+              <strong>COP 490 millones al año</strong>
+              <p>Equivaldría a cerca de 19.700 tarros de COP 25.000 cada uno.</p>
+              <i aria-hidden="true"></i>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section competition" id="competencia">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Otras opciones que ya existen</p>
+          <h2>¿Qué hace diferente a KÉFIRÚ?</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Alternativa</th>
+                <th>Formato</th>
+                <th>Cultivos vivos</th>
+                <th>Información</th>
+                <th>Lo que ofrece</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Confitería tradicional</strong><br><span>Colombina</span></td>
+                <td>Gomita frutal</td>
+                <td>No aplica</td>
+                <td>Convencional</td>
+                <td>Reconocimiento masivo y sabor</td>
+              </tr>
+              <tr>
+                <td><strong>Gomitas probióticas comerciales</strong></td>
+                <td>Gomita o suplemento</td>
+                <td>Cepas aisladas</td>
+                <td>Varía según el producto</td>
+                <td>Formato de suplemento</td>
+              </tr>
+              <tr>
+                <td><strong>Kéfir líquido</strong><br><span>Danone, Lifeway</span></td>
+                <td>Bebida</td>
+                <td>Depende de cada bebida</td>
+                <td>Etiqueta de bebida</td>
+                <td>Formato líquido y sabor fermentado</td>
+              </tr>
+              <tr class="kefiru-row">
+                <td><strong>KÉFIRÚ</strong></td>
+                <td>Gomita frutal</td>
+                <td>En estudio y por validar</td>
+                <td>Clara, sin promesas médicas</td>
+                <td>Kéfir de agua en un formato frutal pequeño</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section canvas-section" id="canvas">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Modelo de negocio</p>
+          <h2>Cómo imaginamos el proyecto</h2>
+        </div>
+        <div class="canvas-grid">
+          <article class="canvas-card">
+            <span>01</span><h3>Para quién</h3>
+            <p>Familias y cuidadores interesados en alimentos ricos, prácticos y bien explicados.</p>
+          </article>
+          <article class="canvas-card">
+            <span>02</span><h3>Qué queremos ofrecer</h3>
+            <p>Una gomita de fruta con kéfir de agua, porción pequeña e información honesta.</p>
+          </article>
+          <article class="canvas-card">
+            <span>03</span><h3>Dónde encontrarla</h3>
+            <p>Tiendas saludables, redes y venta en línea, además de ferias universitarias.</p>
+          </article>
+          <article class="canvas-card">
+            <span>04</span><h3>Cómo conversar</h3>
+            <p>Compartiremos contenido sencillo sobre fermentación y cómo se crea el producto.</p>
+          </article>
+          <article class="canvas-card">
+            <span>05</span><h3>Cómo se sostiene</h3>
+            <p>Venta de tarros de 60 gomitas; más adelante se podrían explorar alianzas de producción.</p>
+          </article>
+          <article class="canvas-card">
+            <span>06</span><h3>Qué necesitamos</h3>
+            <p>Cultivos de kéfir, experiencia del equipo y espacios de laboratorio.</p>
+          </article>
+          <article class="canvas-card">
+            <span>07</span><h3>Qué hacemos</h3>
+            <p>Preparar lotes, revisar los cultivos, escuchar a las familias y cumplir las normas.</p>
+          </article>
+          <article class="canvas-card">
+            <span>08</span><h3>Con quiénes</h3>
+            <p>Universidad, laboratorios, productores de fruta y aliados con equipos para liofilizar.</p>
+          </article>
+          <article class="canvas-card canvas-cost">
+            <span>09</span><h3>En qué invertimos</h3>
+            <p>Ingredientes, envases, pruebas de laboratorio, trámites y trabajo del equipo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section prototype" id="prototipo">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> De la cocina del laboratorio a tu mano</p>
+          <h2>Así nace una gomita KÉFIRÚ</h2>
+        </div>
+        <div class="process-card">
+          <div class="process-title">
+            <span>Cuatro pasos para crearla</span>
+            <strong>Con cuidado en cada mezcla</strong>
+          </div>
+          <svg class="process-flow" viewBox="0 0 1000 220" role="img" aria-label="Diagrama de proceso de producción de KÉFIRÚ">
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L0,6 L9,3 z" fill="#4CAF50"/>
+              </marker>
+            </defs>
+            <g>
+              <circle cx="90" cy="110" r="58" fill="#EDF5EA"/>
+              <path d="M72 114c-12-21 4-43 23-31 16-15 35 4 26 21 8 16-11 30-27 21-13 10-29-1-22-11z" fill="#7B1FA2" opacity=".8"/>
+              <text x="90" y="190" text-anchor="middle" class="svg-title">Cultivo vivo de kéfir</text>
+              <line x1="155" y1="110" x2="215" y2="110" stroke="#4CAF50" stroke-width="3" marker-end="url(#arrow)"/>
+              <rect x="220" y="52" width="150" height="116" rx="58" fill="#FFF8E8" stroke="#FF9800"/>
+              <circle cx="267" cy="110" r="24" fill="#E91E63"/><circle cx="305" cy="110" r="24" fill="#FF9800"/><circle cx="332" cy="110" r="24" fill="#7B1FA2"/>
+              <text x="295" y="190" text-anchor="middle" class="svg-title">Pulpa de fruta real</text>
+              <line x1="375" y1="110" x2="435" y2="110" stroke="#4CAF50" stroke-width="3" marker-end="url(#arrow)"/>
+              <rect x="440" y="52" width="150" height="116" rx="58" fill="#F3F1F7" stroke="#7B1FA2"/>
+              <path d="M476 97h78M476 112h78M476 127h78" stroke="#7B1FA2" stroke-width="8" stroke-linecap="round"/>
+              <text x="515" y="190" text-anchor="middle" class="svg-title">Mezcla suave y gelificada</text>
+              <line x1="595" y1="110" x2="655" y2="110" stroke="#4CAF50" stroke-width="3" marker-end="url(#arrow)"/>
+              <rect x="660" y="52" width="150" height="116" rx="58" fill="#EDF5EA" stroke="#4CAF50"/>
+              <circle cx="735" cy="96" r="16" fill="#FF9800"/><circle cx="710" cy="123" r="16" fill="#E91E63"/><circle cx="759" cy="126" r="16" fill="#7B1FA2"/>
+              <text x="735" y="190" text-anchor="middle" class="svg-title">Gomita lista o liofilizada</text>
+              <line x1="815" y1="110" x2="865" y2="110" stroke="#4CAF50" stroke-width="3" marker-end="url(#arrow)"/>
+              <rect x="870" y="42" width="100" height="136" rx="18" fill="#FFF" stroke="#CBD5D1"/>
+              <rect x="880" y="30" width="80" height="22" rx="10" fill="#C73A3A"/>
+              <text x="920" y="190" text-anchor="middle" class="svg-title">Empaque</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="how-it-works">
+          <div class="how-copy">
+            <p class="eyebrow"><span></span> Cultivos vivos, explicado fácil</p>
+            <h3>¿Cómo funciona y cuáles son sus beneficios?</h3>
+            <p>El kéfir de agua tiene microorganismos diminutos que trabajan juntos durante la fermentación. La idea es mezclarlos con fruta y atraparlos dentro de una gomita suave. Hoy el prototipo se guarda en frío; más adelante queremos probar la liofilización, un secado especial que podría ayudar a conservarlo sin nevera. Aún hay que comprobarlo en el laboratorio.</p>
+            <p class="honesty-note"><strong>Importante:</strong> todavía no afirmamos que las gomitas aporten beneficios para la salud. Primero debemos validar su composición, seguridad y estabilidad.</p>
+          </div>
+          <div class="benefit-list">
+            <article><span class="benefit-icon">✦</span><div><strong>Fácil de llevar</strong><p>Una porción pequeña en un formato sencillo y divertido.</p></div></article>
+            <article><span class="benefit-icon">♥</span><div><strong>Fruta de verdad</strong><p>Pulpa natural y una variedad de sabores para descubrir.</p></div></article>
+            <article><span class="benefit-icon">☺</span><div><strong>Un sabor más amable</strong><p>Buscamos que sea menos ácido que el kéfir líquido.</p></div></article>
+            <article><span class="benefit-icon">✓</span><div><strong>Información honesta</strong><p>Contamos qué sabemos y qué todavía falta comprobar.</p></div></article>
+          </div>
+        </div>
+
+        <div class="prototype-grid">
+          <article class="prototype-card current">
+            <div class="prototype-status"><span></span> Lo que estamos probando</div>
+            <h3>Prototipo actual</h3>
+            <p>La mezcla piloto se conserva refrigerada a 4 °C. Sus ingredientes se combinan con cuidado para proteger los cultivos:</p>
+            <ul>
+              <li><strong>49,9%</strong> kéfir de agua</li>
+              <li><strong>15%</strong> gelatina sin sabor</li>
+              <li><strong>12,5%</strong> azúcar</li>
+              <li><strong>12,5%</strong> agua</li>
+              <li><strong>9,5%</strong> pulpa natural</li>
+              <li><strong>0,7%</strong> agar + goma xantana</li>
+            </ul>
+            <div class="temp-badge">Mezcla por debajo de 40 °C <span>·</span> Se guarda en nevera</div>
+          </article>
+          <article class="prototype-card target">
+            <div class="prototype-status"><span></span> Lo que queremos lograr</div>
+            <h3>Una futura gomita sin nevera</h3>
+            <p>Estamos explorando una versión que pueda guardarse a temperatura ambiente:</p>
+            <ul>
+              <li>Una mezcla con menos agua disponible</li>
+              <li>Kéfir liofilizado añadido al final</li>
+              <li>Sin conservantes que frenen los cultivos vivos</li>
+              <li>Pruebas para saber cuánto duran los cultivos</li>
+            </ul>
+            <div class="temp-badge">Es una meta de investigación, no un producto final</div>
+          </article>
+        </div>
+        <div class="product-present">
+          <div class="mini-jar" aria-hidden="true">
+            <div class="mini-lid"></div><div class="mini-body"><i></i><i></i><i></i></div>
+          </div>
+          <div>
+            <p class="eyebrow"><span></span> Una idea que toma forma</p>
+            <h3>Tarro de vidrio con tapa roja</h3>
+            <p>Imaginamos 60 gomitas pequeñas, hechas con pulpa natural y una variedad abierta de sabores frutales.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section team" id="equipo">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Conoce al equipo</p>
+          <h2>Tres miradas, una idea viva</h2>
+          <p class="section-intro">Estudiantes de la Escuela de Microbiología · Universidad de Antioquia</p>
+        </div>
+        <div class="org-tree" aria-label="Organigrama del equipo">
+          <div class="org-node leader"><span>Dirección</span><strong>Proyecto KÉFIRÚ</strong></div>
+          <div class="org-lines"></div>
+          <div class="team-grid">
+            <article class="profile-card">
+              <img class="profile-avatar" src="assets/img/Valentina.jpeg" alt="Retrato de Valentina Vargas">
+              <div><h3>Valentina Vargas</h3><p class="profile-role">Líder de I+D+i y Formulación Microbiológica</p>
+                <ul><li>Estandariza los cultivos de kéfir de agua.</li><li>Diseña la fórmula y cuida la temperatura de mezcla.</li><li>Prueba si los microorganismos sobreviven al proceso.</li></ul>
+              </div>
+              <span class="profile-tag">Ciencia</span>
+            </article>
+            <article class="profile-card">
+              <img class="profile-avatar" src="assets/img/Isabella.jpeg" alt="Retrato de Isabella Taborda">
+              <div><h3>Isabella Taborda</h3><p class="profile-role">Líder de Calidad, Inocuidad y Bioprocesos</p>
+                <ul><li>Prepara protocolos de higiene y seguridad alimentaria.</li><li>Cuenta los cultivos vivos y revisa cada lote.</li><li>Ayuda a validar cuánto tiempo se conserva el producto.</li></ul>
+              </div>
+              <span class="profile-tag">Calidad</span>
+            </article>
+            <article class="profile-card">
+              <img class="profile-avatar" src="assets/img/Sabrina.jpeg" alt="Retrato de Sabrina Villadiego">
+              <div><h3>Sabrina Villadiego</h3><p class="profile-role">Líder de Desarrollo Empresarial, Mercado y Regulación</p>
+                <ul><li>Define la estrategia y conversa con familias.</li><li>Coordina marca, presupuesto y desarrollo comercial.</li><li>Revisa etiquetado y trámites ante INVIMA.</li></ul>
+              </div>
+              <span class="profile-tag">Desarrollo</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section costs" id="costos">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Inversión proyectada</p>
+          <h2>Estructura de costos clave</h2>
+        </div>
+        <div class="cost-layout">
+          <div class="cost-total">
+            <span>Inversión objetivo · 15 meses</span>
+            <strong>$110M</strong>
+            <small>COP para llegar a TRL 5</small>
+          </div>
+          <div class="cost-chart">
+            <div class="cost-row"><div><span>Pruebas de cultivos vivos y duración del producto</span><strong>$44M</strong></div><div class="cost-track"><i style="width:40%"></i></div><small>40%</small></div>
+            <div class="cost-row"><div><span>Ajustes de la receta y gomita liofilizada</span><strong>$27,5M</strong></div><div class="cost-track"><i style="width:25%"></i></div><small>25%</small></div>
+            <div class="cost-row"><div><span>Trámites, etiquetas y registro de marca</span><strong>$22M</strong></div><div class="cost-track"><i style="width:20%"></i></div><small>20%</small></div>
+            <div class="cost-row"><div><span>Envase, identidad visual y pruebas de sabor</span><strong>$16,5M</strong></div><div class="cost-track"><i style="width:15%"></i></div><small>15%</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ecosystem" id="ecosistema">
+        <div class="ecosystem-inner">
+          <div class="section-heading">
+            <p class="eyebrow"><span></span> Lo que necesitamos para avanzar</p>
+              <h2>Apoyos y próximos pasos</h2>
+          </div>
+          <div class="ecosystem-grid">
+            <article class="ecosystem-card">
+                <h3>Personas y espacios aliados</h3>
+              <ul>
+                  <li><strong>Escuela de Microbiología — Universidad de Antioquia:</strong> respaldo académico y científico.</li>
+                  <li><strong>Laboratorios universitarios de Microbiología y Alimentos:</strong> espacios para probar y validar.</li>
+                  <li><strong>Fondos y convocatorias internacionales:</strong> programas que impulsan biotecnología e innovación en alimentos.</li>
+              </ul>
+            </article>
+              <article class="ecosystem-card success-card">
+                <h3>Qué hace falta para hacerlo realidad</h3>
+                <ul>
+                  <li><strong>Validar ciencia y duración:</strong> medir cuántos cultivos siguen vivos tras liofilizar y guardar el producto.</li>
+                  <li><strong>Conseguir financiación semilla:</strong> para pruebas de laboratorio y lotes piloto.</li>
+                  <li><strong>Cumplir normas y ética:</strong> revisar la Resolución 810, el registro INVIMA y los permisos antes de cualquier prueba con niños.</li>
+                  <li><strong>Sumar aliados de producción:</strong> equipos de liofilización y proveedores de pulpa natural.</li>
+                </ul>
+            </article>
+          </div>
+            <aside class="next-steps">
+              <p class="eyebrow"><span></span> Lo que sigue</p>
+              <h3>Próximos pasos críticos</h3>
+              <ol>
+                <li><span>1</span>Estandarizar una gomita que no necesite refrigeración.</li>
+                <li><span>2</span>Medir los cultivos vivos en el laboratorio.</li>
+                <li><span>3</span>Consultar a familias sobre sabores y aceptación.</li>
+                <li><span>4</span>Iniciar los trámites de marca y registro sanitario.</li>
+              </ol>
+            </aside>
+        </div>
+      </section>
+
+      <section class="section roadmap" id="roadmap">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Plan de trabajo · 12–18 meses</p>
+          <h2>El camino que queremos recorrer</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-phase">
+            <div class="timeline-dot">0–3</div><span>Meses</span>
+            <h3>Conocer la mezcla</h3>
+            <p>Revisar la acidez, los azúcares y cuántos cultivos hay. Ajustar la receta.</p>
+          </article>
+          <article class="timeline-phase">
+            <div class="timeline-dot">3–9</div><span>Meses</span>
+            <h3>Probar una nueva versión</h3>
+            <p>Contar los cultivos a temperatura ambiente, preguntar a cuidadores y probar sabores con adultos.</p>
+          </article>
+          <article class="timeline-phase">
+            <div class="timeline-dot">9–12</div><span>Meses</span>
+            <h3>Preparar los trámites</h3>
+            <p>Hacer un lote piloto e iniciar los trámites sanitarios y de marca.</p>
+          </article>
+          <article class="timeline-phase">
+            <div class="timeline-dot">12–18</div><span>Meses</span>
+            <h3>Aprender de cada lote</h3>
+            <p>Comprobar que los lotes salgan parecidos y explorar ventas de prueba.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section references" id="referencias">
+        <div class="references-grid">
+          <div>
+            <div class="section-heading">
+              <p class="eyebrow"><span></span> De dónde aprendemos</p>
+              <h2>Lecturas de referencia</h2>
+            </div>
+            <ol class="reference-list">
+              <li><strong>NCBI — PubMed Central (PMC8226494)</strong><br>Revisión sobre el kéfir, sus microorganismos y sus características. La lectura no significa que KÉFIRÚ tenga efectos médicos demostrados.</li>
+              <li><strong>ScienceDirect (S2666833522000119)</strong><br>Investigación sobre matrices de gomitas y cómo afectan la supervivencia de microorganismos.</li>
+              <li><strong>Mordor Intelligence (2024/2025)</strong><br>Referencias de mercado sobre kéfir y kéfir de agua.</li>
+              <li><strong>Informes de Expertos (2025)</strong><br>Referencia de mercado para gomitas tipo suplemento en Colombia.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      <section class="section declaration final-disclosure" id="declaracion-final">
+        <div>
+          <p class="eyebrow"><span></span> Transparencia</p>
+          <h2>Cómo usamos herramientas de IA</h2>
+        </div>
+        <div class="ai-register">
+          <h3>Declaración de uso</h3>
+          <div class="ai-row"><strong>Formulación</strong><span>Apoyo para organizar ideas y preguntas de investigación; las decisiones deben validarse en laboratorio.</span></div>
+          <div class="ai-row"><strong>Diseño visual</strong><span>Ideas para el logo, la identidad frutal y la estructura visual, revisadas por el equipo.</span></div>
+          <div class="ai-row"><strong>Pitch y textos</strong><span>Ayuda para ordenar el contenido y redactar versiones más sencillas.</span></div>
+          <div class="ai-row"><strong>Código web</strong><span>Asistencia para crear y mejorar esta página, con pruebas y revisión humana.</span></div>
+          <div class="ai-row"><strong>Actualización v2.0</strong><span>Apoyo en la integración de imágenes, carrusel, lenguaje claro, pruebas y exportación.</span></div>
+          <small>La IA no reemplaza la revisión del equipo ni la evidencia científica. Los datos sobre el producto y sus cultivos deben confirmarse mediante pruebas.</small>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacto">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-logo"><img src="assets/img/logo.jpeg" alt="Logo de KÉFIRÚ"></div>
+          <p>Pequeñas gomitas, una idea viva.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Contacto</h3>
+          <a href="mailto:contacto@kefiru.co">contacto@kefiru.co</a>
+          <p>Escuela de Microbiología<br>Universidad de Antioquia<br>Medellín, Colombia</p>
+        </div>
+        <div class="footer-column">
+          <h3>Enlaces</h3>
+          <a href="#inicio">Inicio</a>
+          <a href="#idea">Nuestra idea</a>
+          <a href="#equipo">Equipo</a>
+          <a href="#referencias">Bibliografía</a>
+        </div>
+        <button class="print-button" type="button" id="print-page">Imprimir / guardar PDF <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 KÉFIRÚ · Escuela de Microbiología UdeA</span>
+        <a href="#inicio">Volver arriba ↑</a>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
