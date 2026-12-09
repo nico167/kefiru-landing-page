@@ -21,6 +21,22 @@ if (printButton) {
   printButton.addEventListener("click", () => window.print());
 }
 
+const promptDetails = Array.from(document.querySelectorAll(".prompt-item"));
+let promptOpenStateBeforePrint = null;
+window.addEventListener("beforeprint", () => {
+  promptOpenStateBeforePrint = promptDetails.map((details) => details.open);
+  promptDetails.forEach((details) => {
+    details.open = true;
+  });
+});
+window.addEventListener("afterprint", () => {
+  if (promptOpenStateBeforePrint === null) return;
+  promptDetails.forEach((details, index) => {
+    details.open = promptOpenStateBeforePrint[index];
+  });
+  promptOpenStateBeforePrint = null;
+});
+
 const carousel = document.querySelector("#hero-carousel");
 if (carousel) {
   const slides = Array.from(carousel.querySelectorAll(".carousel-slide"));

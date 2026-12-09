@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#2E7D32">
     <title>KÉFIRÚ | Una idea viva</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -490,6 +491,73 @@
           <div class="ai-row"><strong>Actualización v2.0</strong><span>Apoyo en la integración de imágenes, carrusel, lenguaje claro, pruebas y exportación.</span></div>
           <small>La IA no reemplaza la revisión del equipo ni la evidencia científica. Los datos sobre el producto y sus cultivos deben confirmarse mediante pruebas.</small>
         </div>
+      </section>
+      <section class="section ai-appendix" id="prompts-modelos">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> Anexo de transparencia</p>
+          <h2>Modelos y prompts utilizados</h2>
+          <p class="section-intro">Un registro claro de qué herramientas apoyaron el trabajo y qué instrucciones guiaron su uso.</p>
+        </div>
+
+        <div class="model-table-wrap">
+          <table class="model-table">
+            <thead>
+              <tr><th>Herramienta y modelo informado</th><th>Uso en el proyecto</th><th>Tipo de apoyo</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Claude · Sonnet 5.5</strong></td>
+                <td>Redacción y organización de textos</td>
+                <td>Generación de texto</td>
+              </tr>
+              <tr>
+                <td><strong>Gemini · 4 Hydrogen</strong></td>
+                <td>Redacción y desarrollo de ideas</td>
+                <td>Generación de texto</td>
+              </tr>
+              <tr>
+                <td><strong>Claude Code · Opus 5.5</strong></td>
+                <td>Asistencia en la creación y edición del sitio</td>
+                <td>Generación de código</td>
+              </tr>
+              <tr>
+                <td><strong>GitHub Copilot SDK en VS Code</strong></td>
+                <td>Implementación, revisión y pruebas de código</td>
+                <td>Generación de código</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="prompt-list">
+          <details class="prompt-item">
+            <summary><span class="prompt-number">01</span><span><strong>Prompt base · Landing page de KÉFIRÚ</strong><small>Diseño, contenido, arquitectura estática y validación.</small></span></summary>
+            <div class="prompt-content">
+              <p><strong>Instrucción principal:</strong> “Actúa como diseñador UI/UX senior, desarrollador frontend especialista y QA Automation Engineer. Construye la landing page oficial de KÉFIRÚ, ‘Pequeñas gomitas, una idea viva’, un proyecto de I+D+i en biotecnología microbiana de la Escuela de Microbiología de la Universidad de Antioquia.”</p>
+              <p><strong>Requisitos registrados:</strong> crear una web estática que pueda abrirse desde <code>index.html</code>, con HTML semántico, CSS adaptable y JavaScript sin frameworks. Presentar el problema, la oportunidad, el mercado TAM/SAM/SOM, la competencia, los nueve bloques Canvas, el prototipo, el equipo, costos, aliados, hoja de ruta, bibliografía y transparencia de IA.</p>
+              <p>Usar una identidad cálida inspirada en kéfir y frutas; crear ilustraciones y un diseño responsive; explicar el prototipo actual refrigerado y la meta de investigación sin prometer efectos médicos no comprobados.</p>
+              <p>Comprobar el resultado en escritorio y móvil con Playwright, revisar errores y desbordamientos, preparar estilos de impresión, generar el PDF y empaquetar los archivos estáticos. <em>Este registro resume el encargo original; se omiten datos de ruta local y las instrucciones operativas de publicación.</em></p>
+            </div>
+          </details>
+
+          <details class="prompt-item">
+            <summary><span class="prompt-number">02</span><span><strong>Prompt de actualización v2.0 · Experiencia y contenido</strong><small>Logo oficial, medios, lenguaje cercano, equipo y próximos pasos.</small></span></summary>
+            <div class="prompt-content">
+              <p><strong>Instrucción principal:</strong> “Actúa como diseñador UI/UX senior especialista en marcas de consumo, desarrollador frontend y QA Automation Engineer. Actualiza integralmente la landing page de KÉFIRÚ.”</p>
+              <p>Usar rutas relativas para todas las imágenes y el video; reescribir los textos con un tono claro, cálido y honesto; explicar qué son los cultivos vivos sin hacer promesas médicas; y dar a la página una estética frutal vibrante con degradados, ilustraciones y microinteracciones.</p>
+              <p>Incorporar el logo oficial y un carrusel accesible con el video y las fotos del prototipo; rediseñar las tarjetas de mercado para evitar texto cortado; explicar el proceso de la gomita y sus beneficios esperados con transparencia; actualizar los perfiles y responsabilidades del equipo con sus fotos; y detallar aliados, requisitos y próximos pasos críticos.</p>
+              <p>Mantener la declaración de IA al final y registrar herramientas y prompts. Probar escritorio y móvil con Playwright, revisar los medios, el carrusel, el contenido y la consola; actualizar la vista de impresión, el PDF y el ZIP. <em>Este registro conserva el contenido esencial del encargo y omite la ruta específica de la computadora.</em></p>
+            </div>
+          </details>
+
+          <details class="prompt-item prompt-suggestion">
+            <summary><span class="prompt-number">03</span><span><strong>Prompt Revisión</strong><small>Revisión antes de entrega.</small></span></summary>
+            <div class="prompt-content">
+              <p>“Revisa la landing de KÉFIRÚ como editor científico y especialista en accesibilidad. Comprueba que cada afirmación sobre cultivos vivos, seguridad, sabor y estabilidad esté respaldada o claramente marcada como hipótesis; identifica promesas médicas, texto difícil de entender, problemas de contraste, navegación por teclado y recortes en móvil. No inventes datos: devuelve una lista de hallazgos con ubicación, gravedad y una corrección concreta.”</p>
+            </div>
+          </details>
+        </div>
+        <p class="appendix-footnote">Los prompts se presentan como síntesis para facilitar su lectura; el equipo puede adjuntar las conversaciones originales si la guía académica requiere transcripciones literales.</p>
       </section>
     </main>
 

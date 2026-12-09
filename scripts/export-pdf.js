@@ -11,6 +11,11 @@ const path = require("path");
   await page.waitForFunction(() =>
     [...document.images].every((image) => image.complete && image.naturalWidth > 0)
   );
+  await page.evaluate(() =>
+    document.querySelectorAll(".prompt-item").forEach((details) => {
+      details.open = true;
+    })
+  );
   await page.emulateMedia({ media: "print" });
   await page.pdf({
     path: path.resolve("KÉFIRÚ_Landing_Page.pdf"),

@@ -12,6 +12,15 @@ test("loads v2 content and all local media", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Pequeñas gomitas, una idea viva" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "¿Cómo funciona y cuáles son sus beneficios?" })).toBeAttached();
   await expect(page.getByRole("heading", { name: "Próximos pasos críticos" })).toBeAttached();
+  await expect(page.locator('link[rel="icon"]')).toHaveAttribute("href", "assets/img/favicon.png");
+  expect((await page.request.get("/assets/img/favicon.png")).status()).toBe(200);
+  await expect(page.getByRole("heading", { name: "Modelos y prompts utilizados" })).toBeAttached();
+  await expect(page.locator(".model-table tbody tr")).toHaveCount(4);
+  await expect(page.locator(".prompt-item")).toHaveCount(3);
+  await expect(page.getByText("Claude · Sonnet 5.5")).toBeAttached();
+  await expect(page.getByText("Gemini · 4 Hydrogen")).toBeAttached();
+  await expect(page.getByText("Claude Code · Opus 5.5")).toBeAttached();
+  await expect(page.locator("#prompts-modelos").locator("..").locator("xpath=following-sibling::footer")).toHaveCount(1);
   await expect(page.locator(".canvas-card")).toHaveCount(9);
   await page.waitForFunction(() => document.querySelector("video")?.readyState >= 1);
 
@@ -110,8 +119,25 @@ test("print view uses the product photo instead of the video", async ({ page }) 
   await page.setViewportSize({ width: 794, height: 1123 });
   await page.emulateMedia({ media: "print" });
   await page.goto("/");
-  await expect(page.locator(".topbar")).toBeHidden();
+  await expect(page.locator(".topbar")).toBeVisible();
+  await expect(page.locator(".topbar .brand-mark")).toBeVisible();
   await expect(page.locator(".carousel-slide:first-child video")).toBeHidden();
   await expect(page.locator(".carousel-slide:first-child .print-poster")).toBeVisible();
+  await page.evaluate(() => window.dispatchEvent(new Event("beforeprint")));
+  await expect(page.locator(".prompt-item:first-child .prompt-content")).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+  const printLayoutFits = await page.evaluate(() => {
+    const table = document.querySelector(".competition table");
+    const tableWrap = document.querySelector(".competition .table-wrap");
+    const product = document.querySelector(".product-present");
+    const jar = document.querySelector(".mini-jar").getBoundingClientRect();
+    const copy = product.lastElementChild.getBoundingClientRect();
+    const noOverlap = jar.right <= copy.left || copy.right <= jar.left
+      || jar.bottom <= copy.top || copy.bottom <= jar.top;
+    return {
+      table: table.scrollWidth <= tableWrap.clientWidth,
+      productHasNoOverlap: noOverlap
+    };
+  });
+  expect(printLayoutFits).toEqual({ table: true, productHasNoOverlap: true });
 });
