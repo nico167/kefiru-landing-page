@@ -11,4 +11,8 @@ Todos los recursos se enlazan mediante rutas relativas dentro de `assets/img/`; 
 - Ejecutar `npm test` para las pruebas de escritorio, móvil y vista de impresión.
 - Ejecutar `npm run export:pdf` y `npm run export:zip` para crear los archivos de entrega.
 
-El proyecto es estático y no necesita backend ni base de datos. El control de versiones es Git local, sin remoto, GitHub ni `gh`.
+El proyecto es estático y no necesita backend ni base de datos. El repositorio remoto se aloja en GitHub; evita incluir información privada en contenido público.
+
+## GitHub Pages
+
+El flujo `.github/workflows/pages.yml` ejecuta las pruebas de Playwright y despliega los archivos estáticos al hacer push a `main`. También se puede iniciar manualmente desde la pestaña **Actions** de GitHub.
